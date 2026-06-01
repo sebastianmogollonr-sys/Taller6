@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Sebastian Mogollon Rueda">
+  <title>Dragon Ball Z — Planeta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/planeta.css" />
+</head>
+<body>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="../index.html" class="navbar__logo">
+        <span class="navbar__logo-vol">VOL.</span>
+        <span class="navbar__logo-num">01</span>
+        <span class="navbar__logo-sep">|</span>
+        <span class="navbar__logo-title">DRAGON BALL Z</span>
+      </a>
+      <ul class="navbar__links">
+        <li><a href="../index.html" class="navbar__link">← Volver al archivo</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ░░ LOADER ░░ -->
+  <div id="loader" class="loader">
+    <div class="loader__bar"><div class="loader__bar-fill"></div></div>
+    <p class="loader__text">LOCALIZANDO PLANETA...</p>
+  </div>
+
+  <!-- ░░ ERROR ░░ -->
+  <div id="errorMsg" class="error-block hidden">
+    <div class="error-block__code">ERROR</div>
+    <p id="errorText" class="error-block__msg"></p>
+    <a href="../index.html" class="btn btn--solid">Volver al archivo</a>
+  </div>
+
+  <!-- ░░ CONTENIDO ░░ -->
+  <main id="planetaContent" class="pl-page hidden">
+
+    <!-- Ficha del planeta -->
+    <article class="pl-ficha">
+      <div class="pl-ficha__img-col">
+        <div class="pl-ficha__img-frame">
+          <img id="pl-img" src="" alt="" class="pl-ficha__img" />
+        </div>
+      </div>
+      <div class="pl-ficha__data-col">
+        <div class="pl-ficha__chapter">REGISTRO PLANETARIO</div>
+        <h1 id="pl-nombre" class="pl-ficha__nombre"></h1>
+        <div id="pl-destruido" class="pl-ficha__destruido hidden">— PLANETA DESTRUIDO —</div>
+        <div class="pl-ficha__rule"></div>
+        <p id="pl-descripcion" class="pl-ficha__desc"></p>
+      </div>
+    </article>
+
+    <!-- Personajes del planeta -->
+    <section id="personajesPlanetaSection" class="pl-residents hidden">
+      <div class="pl-residents__head">
+        <div class="pl-residents__label">CENSO PLANETARIO</div>
+        <h2 class="pl-residents__title">Guerreros del planeta</h2>
+        <div class="pl-residents__rule"></div>
+      </div>
+      <div id="personajesPlanetaGrid" class="characters-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__rule"></div>
+      <div class="footer__row">
+        <span class="footer__brand">DRAGON BALL Z — ARCHIVO UNIVERSAL</span>
+        <span class="footer__copy">Programación Web I · 2024</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/planeta.js"></script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+/* ================================================================
+   personaje.css  —  Dragon Ball Z · Archivo  (V3)
+   Layout: Doble página de manga / periódico especializado
+   Sin animaciones. Sombras flat.
+   ================================================================ */
+
+/* ── PÁGINA ─────────────────────────────────────────────────── */
+.pj-page {
+  max-width: 1100px;
+  margin: 2.5rem auto 4rem;
+  padding: 0 1.5rem;
+}
+
+/* ── FICHA PRINCIPAL ────────────────────────────────────────── */
+.pj-ficha {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 0;
+  border: 2px solid var(--ink-black);
+  box-shadow: var(--shadow-card);
+  background: var(--bg-card-alt);
+  margin-bottom: 3rem;
+}
+
+/* ── COLUMNA IMAGEN ─────────────────────────────────────────── */
+.pj-ficha__img-col {
+  border-right: 2px solid var(--ink-black);
+}
+
+.pj-ficha__img-frame {
+  position: relative;
+  background: #ddd8ce;
+  height: 100%;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+/* Número estilo volumen manga */
+.pj-ficha__img-number {
+  position: absolute;
+  top: 0.8rem;
+  left: 0.8rem;
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: var(--ink-mid);
+  background: rgba(255,255,255,0.7);
+  padding: 0.15rem 0.5rem;
+  border: 1px solid var(--ink-faint);
+}
+
+.pj-ficha__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: grayscale(5%);
+}
+
+/* Pie de foto */
+.pj-ficha__img-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0; right: 0;
+  background: var(--ink-black);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0.35rem 0.5rem;
+}
+
+/* ── COLUMNA DATOS ──────────────────────────────────────────── */
+.pj-ficha__data-col {
+  padding: 2rem 2.2rem 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Etiqueta de capítulo */
+.pj-ficha__chapter {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 0.5rem;
+}
+
+/* Nombre del personaje */
+.pj-ficha__nombre {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 900;
+  color: var(--ink-black);
+  line-height: 1;
+  margin-bottom: 0.6rem;
+  letter-spacing: 1px;
+}
+
+/* Regla divisoria */
+.pj-ficha__rule {
+  height: 2px;
+  background: var(--ink-black);
+  margin: 0.9rem 0;
+  position: relative;
+}
+.pj-ficha__rule::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 0; right: 0;
+  height: 1px;
+  background: var(--red);
+}
+
+/* ── TABLA DE STATS ─────────────────────────────────────────── */
+.pj-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  margin: 0.5rem 0;
+}
+
+.pj-table tr {
+  border-bottom: 1px solid var(--ink-rule);
+}
+.pj-table tr:last-child { border-bottom: none; }
+
+.pj-table__key {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--ink-mid);
+  text-transform: uppercase;
+  padding: 0.5rem 1rem 0.5rem 0;
+  width: 120px;
+  vertical-align: top;
+}
+
+.pj-table__val {
+  font-family: var(--font-serif);
+  color: var(--ink-dark);
+  padding: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.pj-table__val--accent {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--red-dark);
+  font-size: 0.95rem;
+}
+
+/* ── DESCRIPCIÓN ────────────────────────────────────────────── */
+.pj-ficha__desc {
+  font-family: var(--font-serif);
+  font-size: 0.88rem;
+  line-height: 1.85;
+  color: var(--ink-dark);
+  text-align: justify;
+  hyphens: auto;
+  flex: 1;
+}
+
+/* ── TRANSFORMACIONES ───────────────────────────────────────── */
+.transf-section {
+  margin-bottom: 2rem;
+}
+
+.transf-section__head {
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.8rem;
+}
+
+.transf-section__label {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 0.3rem;
+}
+
+.transf-section__title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--ink-black);
+  margin-bottom: 0.6rem;
+}
+
+.transf-section__rule {
+  height: 2px;
+  background: var(--ink-black);
+  position: relative;
+}
+.transf-section__rule::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 0; right: 0;
+  height: 1px;
+  background: var(--red);
+}
+
+/* Grid transformaciones — mismo estilo panel de manga */
+.transf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+  gap: 0;
+  border-top: 2px solid var(--ink-black);
+  border-left: 2px solid var(--ink-black);
+}
+
+/* Card de transformación */
+.transf-card {
+  border-right: 2px solid var(--ink-black);
+  border-bottom: 2px solid var(--ink-black);
+  background: var(--bg-card);
+  text-align: center;
+  cursor: default;
+}
+.transf-card:hover {
+  background: var(--bg-card-alt);
+  box-shadow: inset 0 0 0 3px var(--red);
+}
+
+.transf-card__img-wrap {
+  background: #ddd8ce;
+  height: 160px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-bottom: 2px solid var(--ink-black);
+}
+.transf-card__img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: grayscale(5%);
+}
+
+.transf-card__body {
+  padding: 0.6rem 0.5rem 0.7rem;
+}
+.transf-card__name {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-black);
+  line-height: 1.3;
+  margin-bottom: 0.2rem;
+}
+.transf-card__ki {
+  font-size: 0.72rem;
+  color: var(--red-dark);
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+/* ── RESPONSIVE ─────────────────────────────────────────────── */
+@media (max-width: 720px) {
+  .pj-ficha {
+    grid-template-columns: 1fr;
+  }
+  .pj-ficha__img-col {
+    border-right: none;
+    border-bottom: 2px solid var(--ink-black);
+  }
+  .pj-ficha__img-frame { min-height: 280px; }
+  .pj-ficha__data-col { padding: 1.5rem; }
+  .transf-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  }
+}

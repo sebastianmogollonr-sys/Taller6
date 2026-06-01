@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Sebastian Mogollon Rueda">
+  <title>Dragon Ball Z — Archivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-vol">VOL.</span>
+        <span class="navbar__logo-num">01</span>
+        <span class="navbar__logo-sep">|</span>
+        <span class="navbar__logo-title">DRAGON BALL Z</span>
+      </a>
+      <ul class="navbar__links">
+        <li><a href="index.html" class="navbar__link navbar__link--active">Personajes</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ░░ MASTHEAD ░░ -->
+  <header class="masthead">
+    <div class="masthead__noise"></div>
+    <div class="masthead__inner">
+      <div class="masthead__kicker">— Enciclopedia completa —</div>
+      <h1 class="masthead__title">
+        <span class="masthead__title-main">DRAGON</span>
+        <span class="masthead__title-accent">BALL Z</span>
+      </h1>
+      <div class="masthead__rule"></div>
+      <p class="masthead__deck">Guerreros · Planetas · Transformaciones · Ki</p>
+    </div>
+    <div class="masthead__corner masthead__corner--tl">✦</div>
+    <div class="masthead__corner masthead__corner--tr">✦</div>
+    <div class="masthead__corner masthead__corner--bl">✦</div>
+    <div class="masthead__corner masthead__corner--br">✦</div>
+  </header>
+
+  <!-- ░░ TOOLBAR: BÚSQUEDA + FILTRO ░░ -->
+  <div class="toolbar">
+    <div class="toolbar__inner">
+      <div class="toolbar__search-wrap">
+        <label class="toolbar__label" for="searchInput">BUSCAR</label>
+        <input
+          type="text"
+          id="searchInput"
+          class="toolbar__search"
+          placeholder="Nombre del guerrero..."
+          autocomplete="off"
+        />
+      </div>
+      <div class="toolbar__filter-wrap">
+        <label class="toolbar__label" for="raceFilter">RAZA</label>
+        <select id="raceFilter" class="toolbar__select">
+          <option value="">Todas</option>
+        </select>
+      </div>
+      <span id="resultCount" class="toolbar__count"></span>
+    </div>
+  </div>
+
+  <!-- ░░ LOADER ░░ -->
+  <div id="loader" class="loader">
+    <div class="loader__bar"><div class="loader__bar-fill"></div></div>
+    <p class="loader__text">CARGANDO ARCHIVO...</p>
+  </div>
+
+  <!-- ░░ ERROR ░░ -->
+  <div id="errorMsg" class="error-block hidden">
+    <div class="error-block__code">ERROR 503</div>
+    <p id="errorText" class="error-block__msg">No se pudo conectar con la API.</p>
+    <button id="retryBtn" class="btn btn--solid">Reintentar</button>
+  </div>
+
+  <!-- ░░ GRID ░░ -->
+  <main class="archive">
+    <div id="charactersGrid" class="archive__grid"></div>
+  </main>
+
+  <!-- ░░ PAGINACIÓN ░░ -->
+  <div id="pagination" class="pagination"></div>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__rule"></div>
+      <div class="footer__row">
+        <span class="footer__brand">DRAGON BALL Z — ARCHIVO UNIVERSAL</span>
+        <span class="footer__copy">Programación Web I · 2024</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

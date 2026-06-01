@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Sebastian Mogollon Rueda">
+  <title>Dragon Ball Z — Personaje</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/personaje.css" />
+</head>
+<body>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="../index.html" class="navbar__logo">
+        <span class="navbar__logo-vol">VOL.</span>
+        <span class="navbar__logo-num">01</span>
+        <span class="navbar__logo-sep">|</span>
+        <span class="navbar__logo-title">DRAGON BALL Z</span>
+      </a>
+      <ul class="navbar__links">
+        <li><a href="../index.html" class="navbar__link">← Volver al archivo</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ░░ LOADER ░░ -->
+  <div id="loader" class="loader">
+    <div class="loader__bar"><div class="loader__bar-fill"></div></div>
+    <p class="loader__text">CARGANDO FICHA...</p>
+  </div>
+
+  <!-- ░░ ERROR ░░ -->
+  <div id="errorMsg" class="error-block hidden">
+    <div class="error-block__code">ERROR</div>
+    <p id="errorText" class="error-block__msg"></p>
+    <a href="../index.html" class="btn btn--solid">Volver al archivo</a>
+  </div>
+
+  <!-- ░░ CONTENIDO ░░ -->
+  <main id="personajeContent" class="pj-page hidden">
+
+    <!-- Ficha técnica del personaje -->
+    <article class="pj-ficha">
+
+      <!-- Columna imagen -->
+      <div class="pj-ficha__img-col">
+        <div class="pj-ficha__img-frame">
+          <div class="pj-ficha__img-number" id="pj-id"></div>
+          <img id="pj-img" src="" alt="" class="pj-ficha__img" />
+          <div class="pj-ficha__img-caption" id="pj-nombre-caption"></div>
+        </div>
+      </div>
+
+      <!-- Columna datos -->
+      <div class="pj-ficha__data-col">
+        <div class="pj-ficha__chapter">FICHA DE GUERRERO</div>
+        <h1 id="pj-nombre" class="pj-ficha__nombre"></h1>
+        <div class="pj-ficha__rule"></div>
+
+        <!-- Tabla de stats -->
+        <table class="pj-table">
+          <tbody>
+            <tr>
+              <th class="pj-table__key">RAZA</th>
+              <td id="pj-raza" class="pj-table__val"></td>
+            </tr>
+            <tr>
+              <th class="pj-table__key">GÉNERO</th>
+              <td id="pj-genero" class="pj-table__val"></td>
+            </tr>
+            <tr>
+              <th class="pj-table__key">AFILIACIÓN</th>
+              <td id="pj-afiliacion" class="pj-table__val"></td>
+            </tr>
+            <tr>
+              <th class="pj-table__key">BASE KI</th>
+              <td id="pj-ki" class="pj-table__val pj-table__val--accent"></td>
+            </tr>
+            <tr>
+              <th class="pj-table__key">KI MÁXIMO</th>
+              <td id="pj-maxki" class="pj-table__val pj-table__val--accent"></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="pj-ficha__rule"></div>
+
+        <!-- Descripción -->
+        <p id="pj-descripcion" class="pj-ficha__desc"></p>
+
+        <!-- Botón planeta -->
+        <button id="btnVerPlaneta" class="btn btn--planet">
+          🌍 Planeta de origen: <strong id="pj-planeta-nombre"></strong>
+        </button>
+
+        <!-- Subtítulo oculto para JS -->
+        <span id="pj-subtitulo" style="display:none"></span>
+      </div>
+    </article>
+
+    <!-- Transformaciones -->
+    <section id="transformacionesSection" class="transf-section hidden">
+      <div class="transf-section__head">
+        <div class="transf-section__label">CAPÍTULO II</div>
+        <h2 class="transf-section__title">Transformaciones</h2>
+        <div class="transf-section__rule"></div>
+      </div>
+      <div id="transformacionesGrid" class="transf-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__rule"></div>
+      <div class="footer__row">
+        <span class="footer__brand">DRAGON BALL Z — ARCHIVO UNIVERSAL</span>
+        <span class="footer__copy">Programación Web I · 2024</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/personaje.js"></script>
+</body>
+</html>

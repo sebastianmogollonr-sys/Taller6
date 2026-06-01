@@ -1,0 +1,177 @@
+/* ================================================================
+   planeta.css  —  Dragon Ball Z · Archivo  (V3)
+   Estilo: Registro cartográfico · Enciclopedia impresa
+   Sin animaciones. Sin glassmorphism.
+   ================================================================ */
+
+/* ── PÁGINA ─────────────────────────────────────────────────── */
+.pl-page {
+  max-width: 1100px;
+  margin: 2.5rem auto 4rem;
+  padding: 0 1.5rem;
+}
+
+/* ── FICHA DEL PLANETA ──────────────────────────────────────── */
+.pl-ficha {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 0;
+  border: 2px solid var(--ink-black);
+  box-shadow: var(--shadow-card);
+  background: var(--bg-card-alt);
+  margin-bottom: 3rem;
+}
+
+/* ── COLUMNA IMAGEN ─────────────────────────────────────────── */
+.pl-ficha__img-col {
+  border-right: 2px solid var(--ink-black);
+  background: #0a0e1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  padding: 1.5rem;
+}
+
+.pl-ficha__img-frame {
+  width: 100%;
+  max-width: 200px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid rgba(255,255,255,0.12);
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.05);
+}
+
+.pl-ficha__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Placeholder sin imagen */
+.planeta-img-placeholder {
+  font-size: 5rem;
+  line-height: 1;
+  color: var(--ink-faint);
+}
+
+/* ── COLUMNA DATOS ──────────────────────────────────────────── */
+.pl-ficha__data-col {
+  padding: 2rem 2.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.pl-ficha__chapter {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 0.5rem;
+}
+
+.pl-ficha__nombre {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 900;
+  color: var(--ink-black);
+  line-height: 1;
+  margin-bottom: 0.6rem;
+  letter-spacing: 1px;
+}
+
+/* Estado destruido — sello tipo "cancelado" */
+.pl-ficha__destruido {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: var(--red);
+  border: 2.5px solid var(--red);
+  padding: 0.25rem 0.7rem;
+  width: fit-content;
+  transform: rotate(-2deg);
+  margin-bottom: 0.8rem;
+  background: var(--red-bg);
+}
+
+.pl-ficha__rule {
+  height: 2px;
+  background: var(--ink-black);
+  margin: 0.9rem 0;
+  position: relative;
+}
+.pl-ficha__rule::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 0; right: 0;
+  height: 1px;
+  background: var(--red);
+}
+
+.pl-ficha__desc {
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  line-height: 1.85;
+  color: var(--ink-dark);
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* ── SECCIÓN RESIDENTES ─────────────────────────────────────── */
+.pl-residents { }
+
+.pl-residents__head {
+  margin-bottom: 1.5rem;
+}
+
+.pl-residents__label {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 0.3rem;
+}
+
+.pl-residents__title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--ink-black);
+  margin-bottom: 0.6rem;
+}
+
+.pl-residents__rule {
+  height: 2px;
+  background: var(--ink-black);
+  position: relative;
+}
+.pl-residents__rule::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 0; right: 0;
+  height: 1px;
+  background: var(--red);
+}
+
+/* ── RESPONSIVE ─────────────────────────────────────────────── */
+@media (max-width: 680px) {
+  .pl-ficha {
+    grid-template-columns: 1fr;
+  }
+  .pl-ficha__img-col {
+    border-right: none;
+    border-bottom: 2px solid var(--ink-black);
+    min-height: 200px;
+  }
+  .pl-ficha__data-col { padding: 1.5rem; }
+}
